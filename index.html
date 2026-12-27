@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#071b40" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#09061f" media="(prefers-color-scheme: dark)">
-  <title>Crossroads Chaos | Traffic Control Game for iOS, Android &amp; Web</title>
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0b1d36" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#eef5fc" media="(prefers-color-scheme: light)">
+  <title>GGme Studio | Games for iOS, Android &amp; Web</title>
   <link rel="canonical" href="https://theggme.com/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
@@ -15,58 +15,70 @@
   <link rel="manifest" href="favicon_io/site.webmanifest">
   <link rel="shortcut icon" href="favicon_io/favicon.ico">
 
-  <meta name="description" content="Play Crossroads Chaos, a real-time traffic control game for iOS, Android, and web. Switch lights, prevent crashes, clear emergency routes, and keep the city moving.">
+  <meta name="description" content="Official home of GGme Studio. Play Crossroads Chaos, Zombie League, and upcoming arcade games on iOS, Android, and Web.">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Crossroads Chaos | Keep the City Moving">
-  <meta property="og:description" content="Control signals. Save sirens. Beat rush hour in a real-time traffic strategy game for iOS, Android, and web.">
+  <meta property="og:title" content="GGme Studio">
+  <meta property="og:description" content="Play Crossroads Chaos, Zombie League, and more games crafted for iOS, Android, and Web.">
   <meta property="og:url" content="https://theggme.com/">
-  <meta property="og:site_name" content="Crossroads Chaos">
+  <meta property="og:site_name" content="GGme Studio">
   <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://theggme.com/assets/store/feature_graphic_1024x500.png">
   <meta property="og:image:secure_url" content="https://theggme.com/assets/store/feature_graphic_1024x500.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1024">
   <meta property="og:image:height" content="500">
-  <meta property="og:image:alt" content="Crossroads Chaos isometric city intersection key art">
+  <meta property="og:image:alt" content="GGme Studio games showcase">
   <meta property="og:type" content="website">
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Crossroads Chaos | Traffic Control Game">
-  <meta name="twitter:description" content="Control signals, save sirens, and beat rush hour on iOS, Android, and web.">
+  <meta name="twitter:title" content="GGme Studio">
+  <meta name="twitter:description" content="Play Crossroads Chaos, Zombie League, and upcoming titles on iOS, Android, and Web.">
   <meta name="twitter:image" content="https://theggme.com/assets/store/feature_graphic_1024x500.png">
-  <meta name="twitter:image:alt" content="Crossroads Chaos isometric city intersection key art">
 
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "Organization",
+          "name": "GGme Studio",
+          "url": "https://theggme.com/",
+          "email": "dinhvankiet124@gmail.com"
+        },
+        {
           "@type": "WebSite",
-          "name": "Crossroads Chaos",
+          "name": "GGme Studio",
           "url": "https://theggme.com/",
           "inLanguage": "en"
         },
         {
-          "@type": "VideoGame",
-          "name": "Crossroads Chaos",
-          "description": "A real-time traffic control game where players switch lights, prevent crashes, and keep busy intersections moving.",
-          "url": "https://theggme.com/",
-          "image": "https://theggme.com/assets/store/feature_graphic_1024x500.png",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "iOS, Android, Web",
-          "gamePlatform": ["iOS", "Android", "Web browser"],
-          "inLanguage": "en",
-          "sameAs": [
-            "https://apps.apple.com/us/app/crossroad-chaos/id6762072095",
-            "https://play.google.com/store/apps/details?id=com.ggme.oroad",
-            "https://kietdv.itch.io/crossroad-chaos"
+          "@type": "ItemList",
+          "name": "GGme Studio Games",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "url": "https://theggme.com/games/crossroads-chaos/",
+              "name": "Crossroads Chaos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "url": "https://theggme.com/games/zombie-league/",
+              "name": "Zombie League"
+            }
           ]
         }
       ]
     }
   </script>
+
+  <!-- Game Studio Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FEV842FX0Z"></script>
@@ -78,480 +90,183 @@
   </script>
 
   <script>
-    // Apply the operating system preference before the page renders.
-    document.documentElement.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day';
+    document.documentElement.dataset.theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'day' : 'night';
   </script>
 
-  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/studio.css">
 </head>
 <body>
 
   <!-- Navigation Bar -->
-  <nav class="navbar" aria-label="Primary navigation">
-    <div class="logo-container">
-      <img src="assets/store/app_icon.png" class="logo-icon" alt="Crossroads Chaos Logo">
-      <span class="logo-text">CROSSROADS CHAOS</span>
-    </div>
+  <header class="studio-nav">
+    <nav class="studio-nav-inner" aria-label="Primary navigation">
+      <a href="index.html" class="studio-brand">
+        <span class="studio-mark" aria-hidden="true">GG</span>
+        <span>GGme Studio</span>
+      </a>
 
-    <ul class="nav-links">
-      <li><a href="#how-to-play">How to Play</a></li>
-      <li><a href="#features">Gameplay</a></li>
-      <li><a href="#gallery">Screenshots</a></li>
-      <li><a href="#rewards">Rewards</a></li>
-      <li><a href="#download">Download</a></li>
-    </ul>
+      <ul class="studio-nav-links">
+        <li><a href="#games">Games</a></li>
+        <li><a href="game_support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
 
-    <div class="nav-right">
-      <button class="theme-toggle-btn" id="theme-btn" type="button" title="Switch Day/Night Mode" aria-label="Switch day or night theme">
-        <!-- Sun icon -->
-        <svg id="sun-icon" style="display:none;" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        <!-- Moon icon -->
-        <svg id="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-      </button>
-      <a href="#download" class="btn-play-header">Get the Game</a>
-    </div>
-  </nav>
+      <div class="studio-nav-right">
+        <button class="theme-toggle-btn" id="theme-btn" type="button" title="Switch theme" aria-label="Switch light or dark theme">
+          <svg id="sun-icon" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg id="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
 
   <main>
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <img src="assets/weather/cloud_lowpoly.png" class="floating-bg cloud-l" alt="" aria-hidden="true">
-    <img src="assets/weather/cloud_lowpoly.png" class="floating-bg cloud-r" alt="" aria-hidden="true">
-    <img src="assets/weather/balloon_lowpoly.png" class="floating-bg balloon" alt="" aria-hidden="true">
-    <img src="assets/weather/airplane_lowpoly_red.png" class="floating-bg airplane" alt="" aria-hidden="true">
+    <!-- Hero -->
+    <section class="studio-hero">
+      <div class="hero-aurora hero-aurora--one" aria-hidden="true"></div>
+      <div class="hero-aurora hero-aurora--two" aria-hidden="true"></div>
 
-    <div class="hero-inner">
-      <div class="hero-content">
-        <div class="hero-eyebrow">
-          <span class="signal-dots" aria-hidden="true">
-            <span class="signal-dot signal-dot--red"></span>
-            <span class="signal-dot signal-dot--amber"></span>
-            <span class="signal-dot signal-dot--green"></span>
-          </span>
-          <span class="pill-kicker pill-kicker--amber">5 Cities &bull; Weather &bull; Survival</span>
+      <div class="studio-hero-inner">
+        <div class="hero-copy">
+          <h1 class="studio-hero-title">Play Sharp.<br>Play <span>Anywhere.</span></h1>
+          <p class="studio-hero-subtitle">
+            Fast, tactile arcade games built for iOS, Android, and Web—each crafted with its own world, controls, and identity.
+          </p>
+
+          <div class="studio-hero-actions">
+            <a href="#games" class="btn btn-primary">Explore Games</a>
+            <a href="game_support.html" class="btn btn-secondary">Support</a>
+          </div>
         </div>
 
-        <h1 class="hero-title">Crossroads Chaos</h1>
-        <p class="hero-tagline">
-          Control signals. Save sirens. Beat rush hour. One tap keeps the busiest intersections flowing across iOS, Android, and web.
-        </p>
-
-        <div class="hero-cta">
-          <a href="https://apps.apple.com/us/app/crossroad-chaos/id6762072095" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71,19.5C17.88,20.74,17,21.95,15.66,22c-1.34,.05-1.77-.77-3.29-.77-1.53,0-2,.75-3.27,.8-1.31,.05-2.3-1.32-3.14-2.53C4.25,17,2.94,12.45,4.7,9.39c.87-1.52,2.43-2.48,4.12-2.51,1.28-.02,2.5,.87,3.29,.87,.78,0,2.26-1.07,3.81-.91,1.66,.07,3.02,.72,3.92,1.84a6.79,6.79,0,0,0-3.32,5.76c.02,4,3.25,5.34,3.28,5.35ZM15.8,5.17A5.23,5.23,0,0,0,17.16,1.4a5.27,5.27,0,0,0-3.53,1.83,5.08,5.08,0,0,0-1.42,3.67,4.35,4.35,0,0,0,3.59-1.73Z"/></svg>
-            App Store
+        <div class="hero-deck" aria-label="Featured games preview">
+          <a href="games/crossroads-chaos/" class="deck-card deck-card--back" aria-label="View Crossroads Chaos">
+            <img src="assets/store/header_key_art.png" alt="Crossroads Chaos key art" width="1920" height="1080">
+            <span class="deck-caption">Crossroads Chaos</span>
           </a>
-          <a href="https://play.google.com/store/apps/details?id=com.ggme.oroad" target="_blank" rel="noopener noreferrer" class="btn btn-android">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.63 2.26a1.4 1.4 0 0 0-.38.97v17.54c0 .35.13.69.38.97l9.47-9.74L3.63 2.26Zm10.4 8.78 2.76-2.84L5.1 1.48c-.2-.12-.41-.18-.62-.19l9.55 9.75Zm0 1.92-9.55 9.75c.21-.01.42-.07.62-.19l11.69-6.72-2.76-2.84Zm3.93-3.89-3 2.93 3 2.93 2.1-1.21c.46-.26.69-.69.69-1.12s-.23-.86-.69-1.12l-2.1-1.21Z"/></svg>
-            Google Play
-          </a>
-          <a href="https://kietdv.itch.io/crossroad-chaos" target="_blank" rel="noopener noreferrer" class="btn play-now-btn">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.5 2.54 1.96 3.96h-3.92c.46-1.42 1.13-2.76 1.96-3.96zM4.26 14a7.9 7.9 0 0 1 0-4h3.08A16.9 16.9 0 0 0 7.2 12c0 .68.05 1.35.14 2H4.26zm.81 2h2.95c.34 1.25.82 2.45 1.38 3.56A8.03 8.03 0 0 1 5.07 16zM12 19.96A14.1 14.1 0 0 1 10.04 16h3.92A14.1 14.1 0 0 1 12 19.96zM14.4 19.56c.56-1.11 1.04-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.66 14H7.34A14.9 14.9 0 0 1 7.2 12c0-.68.05-1.35.14-2h9.32c.09.65.14 1.32.14 2 0 .68-.05 1.35-.14 2z"/></svg>
-            Play Now
+          <a href="games/zombie-league/" class="deck-card deck-card--front" aria-label="View Zombie League">
+            <img src="assets/games/zombie-league/header_key_art.png" class="pixel-art" alt="Zombie League key art" width="5244" height="2950">
+            <span class="deck-caption">Zombie League</span>
           </a>
         </div>
+      </div>
+    </section>
 
-        <div class="hero-highlights">
-          <span>5 Iconic Districts</span>
-          <span>Real-Time Signals &amp; Power-Ups</span>
-          <span>Global Daily Leaderboards</span>
-        </div>
+    <!-- Games Catalog -->
+    <!-- To add a new game: duplicate one <article class="game-card"> block below and place its assets under assets/games/<slug>/ and page under games/<slug>/index.html -->
+    <section class="games-catalog" id="games" aria-labelledby="games-title">
+      <div class="section-head">
+        <h2 id="games-title">Games</h2>
       </div>
 
-      <div class="hero-visual">
-        <div class="hero-showcase-frame">
-          <img src="assets/store/header_key_art.png" class="hero-showcase-img hero-showcase-img--day" alt="Crossroads Chaos metropolis intersection key art" width="1920" height="1080">
-          <img src="assets/store/02_survival_neon_rain.png" class="hero-showcase-img hero-showcase-img--night" alt="Crossroads Chaos survival neon rain mode" width="1920" height="1080">
-        </div>
-        <div class="hero-app-chip">
-          <img src="assets/store/app_icon.png" alt="" aria-hidden="true">
-          <div class="hero-app-chip-text">
-            <span class="hero-app-chip-title">FREE ARCADE STRATEGY</span>
-            <span class="hero-app-chip-sub">iPhone &bull; iPad &bull; Android &bull; Web</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- How to Play Section -->
-  <section class="how-to-play" id="how-to-play" aria-labelledby="how-to-play-title">
-    <div class="section-title-wrapper">
-      <span class="signal-dots" aria-hidden="true">
-        <span class="signal-dot signal-dot--red"></span>
-        <span class="signal-dot signal-dot--amber"></span>
-        <span class="signal-dot signal-dot--green"></span>
-      </span>
-      <span class="pill-kicker pill-kicker--green">Quick to Learn</span>
-      <h2 class="section-title" id="how-to-play-title">Three Steps to Save the Street</h2>
-    </div>
-
-    <div class="how-to-play-grid">
-      <article class="play-step">
-        <span class="step-number">1</span>
-        <h3>Watch the Traffic Build</h3>
-        <p>Keep an eye on every crossing lane as rush hour accelerates and rogue taxis test your timing.</p>
-      </article>
-      <article class="play-step">
-        <span class="step-number">2</span>
-        <h3>Flip Signals &amp; Place Lights</h3>
-        <p>Tap lights or drag and drop extra signals at key junctions to clear bottlenecks before gridlock hits.</p>
-      </article>
-      <article class="play-step">
-        <span class="step-number">3</span>
-        <h3>Protect Every Siren</h3>
-        <p>Escort ambulances and police units safely through the city to earn zero-crash bonuses and top ranks.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- Feature Grid Section -->
-  <section class="features" id="features">
-    <img src="assets/weather/helicopter_lowpoly.png" class="floating-bg helicopter" alt="" aria-hidden="true">
-    <img src="assets/weather/birds_lowpoly.png" class="floating-bg birds" alt="" aria-hidden="true">
-
-    <div class="section-title-wrapper">
-      <span class="pill-kicker pill-kicker--amber">Real-Time Traffic Control</span>
-      <h2 class="section-title">Master the Rush Hour</h2>
-    </div>
-
-    <div class="features-grid">
-      <!-- Feature 1 -->
-      <div class="feature-card">
-        <div class="feature-icon-wrapper">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3>Command Mega Junctions</h3>
-        <p>Flip signals, deploy portable lights, and turn gridlocked intersections into smooth-flowing districts.</p>
-
-        <div class="feature-details">
-          <div class="detail-item">
-            <span class="label">5 Iconic Cities</span>
-            <span class="value">Classic Crossroad to An Phu</span>
-          </div>
-          <div class="detail-item">
-            <span class="label">Drag &amp; Drop</span>
-            <span class="value">Add signals where you need them</span>
-          </div>
-          <div class="detail-item">
-            <span class="label">Power-Ups</span>
-            <span class="value">Brooms, shields &amp; speed boosts</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Feature 2 -->
-      <div class="feature-card">
-        <div class="feature-icon-wrapper">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01"/></svg>
-        </div>
-        <h3>Protect Every Siren</h3>
-        <p>One mistimed light can stall an emergency convoy. React fast, bust rogue taxis, and protect your streak.</p>
-
-        <div class="feature-details">
-          <div class="detail-item">
-            <span class="label">Emergency Escort</span>
-            <span class="value">Clear lanes for sirens</span>
-          </div>
-          <div class="detail-item">
-            <span class="label">Zero-Crash Bonus</span>
-            <span class="value">Clean runs multiply points</span>
-          </div>
-          <div class="detail-item">
-            <span class="label">Daily Ranks</span>
-            <span class="value">Climb global leaderboards</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Feature 3 -->
-      <div class="feature-card">
-        <div class="feature-icon-wrapper">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 19c0 1.66-1.34 3-3 3s-3-1.34-3-3 1.34-3 3-3c.4 0 .76.08 1.1.22a6 6 0 0 1 11.8-2.22A4.5 4.5 0 0 1 22 18.5c0 2.49-2.01 4.5-4.5 4.5a4.5 4.5 0 0 1-3.5-1.63M16 13v6M8 13v6M12 15v6"/></svg>
-        </div>
-        <h3>Survive Neon Storms</h3>
-        <p>Adapt to rain, night filters, and shifting city moods as Survival Mode pushes your reflexes to the limit.</p>
-
-        <div class="feature-details">
-          <div class="detail-item">
-            <span class="label">Dynamic Weather</span>
-            <span class="value">Rain, storms &amp; sunny skies</span>
-          </div>
-          <div class="detail-item">
-            <span class="label">Visual Filters</span>
-            <span class="value">Neon, Pop Art &amp; Night modes</span>
-          </div>
-          <div class="detail-item">
-            <span class="label">Endless Runs</span>
-            <span class="value">Defend your survival record</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Screenshots Gallery Section -->
-  <section class="gallery" id="gallery">
-    <div class="section-title-wrapper">
-      <span class="signal-dots" aria-hidden="true">
-        <span class="signal-dot signal-dot--red"></span>
-        <span class="signal-dot signal-dot--amber"></span>
-        <span class="signal-dot signal-dot--green"></span>
-      </span>
-      <span class="pill-kicker pill-kicker--cyan">Store Showcase</span>
-      <h2 class="section-title">Inside Crossroads Chaos</h2>
-    </div>
-
-    <div class="gallery-carousel-wrapper">
-      <button class="carousel-nav-btn prev" type="button" onclick="moveCarousel(-1)" aria-label="Previous game screenshot">&lt;</button>
-      <button class="carousel-nav-btn next" type="button" onclick="moveCarousel(1)" aria-label="Next game screenshot">&gt;</button>
-
-      <div class="gallery-viewport">
-        <div class="gallery-carousel" id="carousel-track">
-          <!-- Slide 1 -->
-          <div class="carousel-slide">
-            <div class="carousel-media">
-              <img src="assets/store/01_metropolis_rush_hour.png" alt="Master the Rush Hour gameplay showcase" width="1920" height="1080">
+      <div class="games-grid">
+        <!-- Game 1: Crossroads Chaos -->
+        <article class="game-card">
+          <a href="games/crossroads-chaos/" class="game-card-media" aria-label="Open Crossroads Chaos page">
+            <img src="assets/store/header_key_art.png" alt="Crossroads Chaos isometric city intersection" width="1920" height="1080">
+          </a>
+          <div class="game-card-body">
+            <div class="game-card-header">
+              <img src="assets/store/app_icon.png" class="game-card-icon" alt="Crossroads Chaos icon">
+              <div>
+                <h3 class="game-card-title">Crossroads Chaos</h3>
+                <span class="game-card-genre">Real-Time Traffic Strategy</span>
+              </div>
             </div>
-            <div class="carousel-caption-bar">
-              <span class="carousel-title">01 &bull; Master the Rush Hour</span>
-              <span class="carousel-desc">Flip signals, clear gridlock, and beat the clock across bustling lanes.</span>
+            <p class="game-card-desc">
+              Control signals, place portable lights, escort emergency sirens, and survive dynamic weather across 5 bustling isometric cities.
+            </p>
+            <div class="game-card-actions">
+              <a href="games/crossroads-chaos/" class="btn btn-primary btn-sm">View Game</a>
+              <a href="https://kietdv.itch.io/crossroad-chaos" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Play Web</a>
             </div>
           </div>
-          <!-- Slide 2 -->
-          <div class="carousel-slide">
-            <div class="carousel-media">
-              <img src="assets/store/02_survival_neon_rain.png" alt="Survive Neon Storms gameplay showcase" width="1920" height="1080" loading="lazy">
-            </div>
-            <div class="carousel-caption-bar">
-              <span class="carousel-title">02 &bull; Survive Neon Storms</span>
-              <span class="carousel-desc">Adapt to rain, neon night filters, and nonstop emergency sirens.</span>
-            </div>
-          </div>
-          <!-- Slide 3 -->
-          <div class="carousel-slide">
-            <div class="carousel-media">
-              <img src="assets/store/03_an_phu_interchange.png" alt="Command Mega Junctions gameplay showcase" width="1920" height="1080" loading="lazy">
-            </div>
-            <div class="carousel-caption-bar">
-              <span class="carousel-title">03 &bull; Command Mega Junctions</span>
-              <span class="carousel-desc">Place portable signals strategically and bust rogue taxis on multi-lane roads.</span>
-            </div>
-          </div>
-          <!-- Slide 4 -->
-          <div class="carousel-slide">
-            <div class="carousel-media">
-              <img src="assets/store/04_all_cities_unlocked.png" alt="Conquer Every District level select showcase" width="1920" height="1080" loading="lazy">
-            </div>
-            <div class="carousel-caption-bar">
-              <span class="carousel-title">04 &bull; Conquer Every District</span>
-              <span class="carousel-desc">Unlock 5 distinct isometric cities and beat your highest score on each map.</span>
-            </div>
-          </div>
-          <!-- Slide 5 -->
-          <div class="carousel-slide">
-            <div class="carousel-media">
-              <img src="assets/store/05_global_daily_leaderboard.png" alt="Climb Global Leaderboards showcase" width="1920" height="1080" loading="lazy">
-            </div>
-            <div class="carousel-caption-bar">
-              <span class="carousel-title">05 &bull; Climb Global Leaderboards</span>
-              <span class="carousel-desc">Compete in daily challenges and defend your top survival time.</span>
-            </div>
-          </div>
-          <!-- Slide 6 -->
-          <div class="carousel-slide">
-            <div class="carousel-media">
-              <img src="assets/store/06_reward_progression.png" alt="Earn Epic Rewards progression showcase" width="1920" height="1080" loading="lazy">
-            </div>
-            <div class="carousel-caption-bar">
-              <span class="carousel-title">06 &bull; Earn Epic Rewards</span>
-              <span class="carousel-desc">Unlock VIP convoys, helicopters, weather styles, filters, and new maps.</span>
-            </div>
-          </div>
-          <!-- Slide 7 -->
-          <div class="carousel-slide">
-            <div class="carousel-media">
-              <img src="assets/store/07_victory_new_best.png" alt="Protect Every Siren victory summary showcase" width="1920" height="1080" loading="lazy">
-            </div>
-            <div class="carousel-caption-bar">
-              <span class="carousel-title">07 &bull; Protect Every Siren</span>
-              <span class="carousel-desc">Escort ambulances and police cars with zero crashes to unlock new levels.</span>
-            </div>
-          </div>
-          <!-- Slide 8 -->
-          <div class="carousel-slide">
-            <div class="carousel-media">
-              <img src="assets/store/08_main_menu_live.png" alt="Crossroads Chaos live interactive main menu" width="1920" height="1080" loading="lazy">
-            </div>
-            <div class="carousel-caption-bar">
-              <span class="carousel-title">08 &bull; Live Arcade Strategy</span>
-              <span class="carousel-desc">Jump straight into a living isometric city built for fast mobile sessions.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="carousel-dots" id="carousel-dots-container"></div>
-    </div>
-  </section>
-
-  <!-- Gameplay Videos Section -->
-  <section class="videos" id="videos" aria-labelledby="videos-title">
-    <div class="section-title-wrapper">
-      <span class="pill-kicker pill-kicker--green">See It in Motion</span>
-      <h2 class="section-title" id="videos-title">A City That Never Stops Moving</h2>
-    </div>
-
-    <div class="video-grid">
-      <a class="video-card" href="https://youtu.be/5i8locKlKF4?si=BMd9lnMFyZkhmVGU" target="_blank" rel="noopener noreferrer" aria-label="Watch Crossroads Chaos gameplay video 1 on YouTube">
-        <span class="video-thumbnail">
-          <img src="https://i.ytimg.com/vi/5i8locKlKF4/hqdefault.jpg" alt="Crossroads Chaos gameplay video preview" loading="lazy">
-          <span class="video-play-button" aria-hidden="true"></span>
-        </span>
-        <div class="video-card-copy">
-          <h3>Keep the Flow Going</h3>
-          <p>Every light change shapes the next close call. Watch on YouTube.</p>
-        </div>
-      </a>
-      <a class="video-card" href="https://youtu.be/A_w4ApOPEME?si=QpOCog9W4BgdLclL" target="_blank" rel="noopener noreferrer" aria-label="Watch Crossroads Chaos gameplay video 2 on YouTube">
-        <span class="video-thumbnail">
-          <img src="https://i.ytimg.com/vi/A_w4ApOPEME/hqdefault.jpg" alt="Crossroads Chaos gameplay video preview" loading="lazy">
-          <span class="video-play-button" aria-hidden="true"></span>
-        </span>
-        <div class="video-card-copy">
-          <h3>Stay One Step Ahead</h3>
-          <p>Read the streets, react quickly, and keep the city under control. Watch on YouTube.</p>
-        </div>
-      </a>
-      <a class="video-card" href="https://youtu.be/5J8nTmxI6QQ?si=_IXx2DUiZ6fAo8Ph" target="_blank" rel="noopener noreferrer" aria-label="Watch Crossroads Chaos gameplay video 3 on YouTube">
-        <span class="video-thumbnail">
-          <img src="https://i.ytimg.com/vi/5J8nTmxI6QQ/hqdefault.jpg" alt="Crossroads Chaos gameplay video preview" loading="lazy">
-          <span class="video-play-button" aria-hidden="true"></span>
-        </span>
-        <div class="video-card-copy">
-          <h3>Turn Chaos into a Clean Run</h3>
-          <p>There is always another route to clear and another score to beat. Watch on YouTube.</p>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <!-- Rewards Section -->
-  <section class="rewards" id="rewards" aria-labelledby="rewards-title">
-    <div class="section-title-wrapper">
-      <span class="pill-kicker pill-kicker--amber">Unlock &amp; Collect</span>
-      <h2 class="section-title" id="rewards-title">Earn Epic Rewards</h2>
-    </div>
-
-    <div class="rewards-track-wrapper">
-      <div class="rewards-grid">
-        <article class="reward-card">
-          <div class="reward-tile">
-            <img src="assets/weather/powerup_shield.svg" class="reward-icon" alt="Shield power-up">
-          </div>
-          <span class="reward-status">Unlocked</span>
-          <h3>Helpful Power-Ups</h3>
-          <p>Deploy shields, lane brooms, and extra signals to rescue your toughest intersections.</p>
         </article>
-        <article class="reward-card">
-          <div class="reward-tile">
-            <img src="assets/weather/play.svg" class="reward-icon" alt="New map unlock">
+
+        <!-- Game 2: Zombie League -->
+        <article class="game-card">
+          <a href="games/zombie-league/" class="game-card-media" aria-label="Open Zombie League page">
+            <img src="assets/games/zombie-league/header_key_art.png" class="pixel-art" alt="Zombie League pixel-art Hoops 3v3, Soccer 5v5, and Zombie Siege" width="5244" height="2950">
+          </a>
+          <div class="game-card-body">
+            <div class="game-card-header">
+              <img src="assets/games/zombie-league/app_icon.png" class="game-card-icon pixel-art" alt="Zombie League icon">
+              <div>
+                <h3 class="game-card-title">Zombie League</h3>
+                <span class="game-card-genre">Pixel-Art Sports &amp; Survival</span>
+              </div>
+            </div>
+            <p class="game-card-desc">
+              GBA-style 2.5D pixel-art mashup: dunk in Hoops 3v3, bounce goals in Soccer 5v5, and hold off 8 zombie types in Zombie Siege.
+            </p>
+            <div class="game-card-actions">
+              <a href="games/zombie-league/" class="btn btn-primary btn-sm">View Game</a>
+              <a href="https://backyard-hoops-3v3.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Play Web</a>
+            </div>
           </div>
-          <span class="reward-status">Unlocked</span>
-          <h3>5 Bustling Maps</h3>
-          <p>Open up fresh districts from Classic Crossroad to An Phu Interchange.</p>
         </article>
-        <article class="reward-card">
-          <div class="reward-tile">
-            <img src="assets/weather/cloud_lowpoly.png" class="reward-icon" alt="Weather unlock">
+
+        <!-- Coming Soon Slot -->
+        <article class="game-card game-card--upcoming" aria-label="Upcoming GGme Studio game">
+          <div class="upcoming-media" aria-hidden="true">
+            <div class="upcoming-emblem">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="5"/></svg>
+            </div>
           </div>
-          <span class="reward-status">Unlocked</span>
-          <h3>Weather &amp; Convoys</h3>
-          <p>Bring helicopters, VIP convoys, and storm moods into every high-score run.</p>
-        </article>
-        <article class="reward-card reward-card--featured">
-          <div class="reward-tile">
-            <img src="assets/weather/filter_neon_city.svg" class="reward-icon" alt="Neon city visual style unlock">
+          <div class="game-card-body">
+            <div class="game-card-header">
+              <div class="game-card-icon upcoming-app-icon" aria-hidden="true">?</div>
+              <div>
+                <h3 class="game-card-title">Coming Soon</h3>
+                <span class="game-card-genre">Unannounced Project</span>
+              </div>
+            </div>
+            <p class="game-card-desc">
+              Our next arcade game is currently in development. Stay tuned for announcements and early previews.
+            </p>
+            <div class="game-card-actions game-card-actions--single">
+              <span class="btn btn-secondary btn-sm btn-disabled" aria-disabled="true">In Development</span>
+            </div>
           </div>
-          <span class="reward-status">Special Filter</span>
-          <h3>Pop Art &amp; Neon City</h3>
-          <p>Transform your city skyline with vibrant visual filters as you level up.</p>
         </article>
       </div>
-    </div>
-  </section>
-
-  <!-- Download Call-to-action Section -->
-  <section class="download-section" id="download" aria-labelledby="download-title">
-    <div class="download-card">
-      <div class="download-copy">
-        <div class="download-brand-row">
-          <img src="assets/store/app_icon.png" class="download-app-icon" alt="Crossroads Chaos App Icon">
-          <span class="signal-dots" aria-hidden="true">
-            <span class="signal-dot signal-dot--red"></span>
-            <span class="signal-dot signal-dot--amber"></span>
-            <span class="signal-dot signal-dot--green"></span>
-          </span>
-          <span class="pill-kicker pill-kicker--amber">Available Now</span>
-        </div>
-        <h2 class="download-title" id="download-title">Ready to Beat Rush Hour?</h2>
-        <p class="download-description">
-          Download Crossroads Chaos on iPhone, iPad, or Android and prove you can keep the busiest intersections under control.
-        </p>
-      </div>
-
-      <div class="download-actions">
-        <a href="https://apps.apple.com/us/app/crossroad-chaos/id6762072095" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71,19.5C17.88,20.74,17,21.95,15.66,22c-1.34,.05-1.77-.77-3.29-.77-1.53,0-2,.75-3.27,.8-1.31,.05-2.3-1.32-3.14-2.53C4.25,17,2.94,12.45,4.7,9.39c.87-1.52,2.43-2.48,4.12-2.51,1.28-.02,2.5,.87,3.29,.87,.78,0,2.26-1.07,3.81-.91,1.66,.07,3.02,.72,3.92,1.84a6.79,6.79,0,0,0-3.32,5.76c.02,4,3.25,5.34,3.28,5.35ZM15.8,5.17A5.23,5.23,0,0,0,17.16,1.4a5.27,5.27,0,0,0-3.53,1.83,5.08,5.08,0,0,0-1.42,3.67,4.35,4.35,0,0,0,3.59-1.73Z"/></svg>
-          Download on the App Store
-        </a>
-        <a href="https://play.google.com/store/apps/details?id=com.ggme.oroad" target="_blank" rel="noopener noreferrer" class="btn btn-android">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.63 2.26a1.4 1.4 0 0 0-.38.97v17.54c0 .35.13.69.38.97l9.47-9.74L3.63 2.26Zm10.4 8.78 2.76-2.84L5.1 1.48c-.2-.12-.41-.18-.62-.19l9.55 9.75Zm0 1.92-9.55 9.75c.21-.01.42-.07.62-.19l11.69-6.72-2.76-2.84Zm3.93-3.89-3 2.93 3 2.93 2.1-1.21c.46-.26.69-.69.69-1.12s-.23-.86-.69-1.12l-2.1-1.21Z"/></svg>
-          Get it on Google Play
-        </a>
-        <p class="download-note">Supports iOS 15.0 or later and Android devices via Google Play.</p>
-      </div>
-    </div>
-  </section>
+    </section>
   </main>
 
   <!-- Footer -->
-  <footer>
-    <div class="footer-content">
-      <div class="footer-brand">
-        <div class="logo-container">
-          <img src="assets/store/app_icon.png" class="logo-icon" alt="Crossroads Chaos Logo">
-          <span class="logo-text">CROSSROADS CHAOS</span>
-        </div>
-        <p>Fast arcade traffic strategy made by GGme Studio.</p>
+  <footer class="studio-footer">
+    <div class="studio-footer-grid">
+      <div class="studio-footer-brand">
+        <a href="index.html" class="studio-brand">
+          <span class="studio-mark" aria-hidden="true">GG</span>
+          <span>GGme Studio</span>
+        </a>
+        <p>Independent games for iOS, Android, and Web.</p>
       </div>
 
-      <div class="footer-links-group">
-        <h4>Game</h4>
+      <div>
+        <h4>Games</h4>
         <ul>
-          <li><a href="#how-to-play">How to Play</a></li>
-          <li><a href="#features">Gameplay</a></li>
-          <li><a href="#gallery">Screenshots</a></li>
-          <li><a href="#videos">Gameplay Videos</a></li>
-          <li><a href="#rewards">Rewards</a></li>
+          <li><a href="games/crossroads-chaos/">Crossroads Chaos</a></li>
+          <li><a href="games/zombie-league/">Zombie League</a></li>
         </ul>
       </div>
 
-      <div class="footer-links-group">
-        <h4>Support</h4>
+      <div>
+        <h4>Support &amp; Legal</h4>
         <ul>
           <li><a href="game_support.html">Game Support</a></li>
           <li><a href="privacy.html">Privacy Policy</a></li>
-          <li><a href="terms.html">Terms</a></li>
+          <li><a href="apple_tv_privacy.html">Apple TV Privacy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
         </ul>
       </div>
     </div>
 
-    <div class="footer-bottom">
+    <div class="studio-footer-bottom">
       <div>&copy; 2026 GGme Studio. All rights reserved.</div>
-      <div class="footer-store-links">
-        <a href="https://apps.apple.com/us/app/crossroad-chaos/id6762072095" target="_blank" rel="noopener noreferrer">App Store</a>
-        <a href="https://play.google.com/store/apps/details?id=com.ggme.oroad" target="_blank" rel="noopener noreferrer">Google Play</a>
+      <div class="studio-footer-bottom-links">
         <a href="game_support.html">Support</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
@@ -559,11 +274,10 @@
     </div>
   </footer>
 
-  <!-- Page Logic -->
+  <!-- Theme Toggle -->
   <script>
-    // Theme Mode Toggle
-    const colorSchemeQuery = window.matchMedia('(prefers-color-scheme: dark)');
-    let themeMode = colorSchemeQuery.matches ? 'night' : 'day';
+    const colorSchemeQuery = window.matchMedia('(prefers-color-scheme: light)');
+    let themeMode = colorSchemeQuery.matches ? 'day' : 'night';
     const themeBtn = document.getElementById('theme-btn');
     const sunIcon = document.getElementById('sun-icon');
     const moonIcon = document.getElementById('moon-icon');
@@ -574,74 +288,20 @@
       sunIcon.style.display = mode === 'day' ? 'block' : 'none';
       moonIcon.style.display = mode === 'night' ? 'block' : 'none';
       themeBtn.setAttribute('aria-pressed', String(mode === 'night'));
-      const nextMode = mode === 'night' ? 'day' : 'night';
+      const nextMode = mode === 'night' ? 'light' : 'dark';
       themeBtn.setAttribute('aria-label', `Switch to ${nextMode} mode`);
       themeBtn.title = `Switch to ${nextMode} mode`;
     }
 
-    window.addEventListener('DOMContentLoaded', () => {
-      applyTheme(themeMode);
-      buildCarouselDots();
-    });
+    window.addEventListener('DOMContentLoaded', () => applyTheme(themeMode));
+    themeBtn.addEventListener('click', () => applyTheme(themeMode === 'night' ? 'day' : 'night'));
 
-    themeBtn.addEventListener('click', () => {
-      applyTheme(themeMode === 'night' ? 'day' : 'night');
-    });
-
-    function syncThemeWithSystem(event) {
-      applyTheme(event.matches ? 'night' : 'day');
-    }
-
+    const syncThemeWithSystem = (event) => applyTheme(event.matches ? 'day' : 'night');
     if (colorSchemeQuery.addEventListener) {
       colorSchemeQuery.addEventListener('change', syncThemeWithSystem);
     } else {
       colorSchemeQuery.addListener(syncThemeWithSystem);
     }
-
-    // Carousel Logic
-    let currentSlide = 0;
-    const totalSlides = document.querySelectorAll('.carousel-slide').length;
-    const carouselTrack = document.getElementById('carousel-track');
-
-    function buildCarouselDots() {
-      const dotsContainer = document.getElementById('carousel-dots-container');
-      dotsContainer.innerHTML = '';
-      for (let i = 0; i < totalSlides; i++) {
-        const dot = document.createElement('button');
-        dot.type = 'button';
-        dot.className = `carousel-dot ${i === 0 ? 'active' : ''}`;
-        dot.setAttribute('aria-label', `Show screenshot ${i + 1}`);
-        dot.setAttribute('aria-current', i === 0 ? 'true' : 'false');
-        dot.onclick = () => jumpToSlide(i);
-        dotsContainer.appendChild(dot);
-      }
-    }
-
-    function moveCarousel(direction) {
-      currentSlide = (currentSlide + direction + totalSlides) % totalSlides;
-      updateCarouselDOM();
-    }
-
-    function jumpToSlide(index) {
-      currentSlide = index;
-      updateCarouselDOM();
-    }
-
-    function updateCarouselDOM() {
-      carouselTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
-
-      const dots = document.querySelectorAll('.carousel-dot');
-      dots.forEach((dot, idx) => {
-        if (idx === currentSlide) {
-          dot.classList.add('active');
-          dot.setAttribute('aria-current', 'true');
-        } else {
-          dot.classList.remove('active');
-          dot.setAttribute('aria-current', 'false');
-        }
-      });
-    }
   </script>
-  <script type="module" src="remote-config-client.js"></script>
 </body>
 </html>
