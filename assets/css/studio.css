@@ -158,6 +158,14 @@ button:focus-visible {
   text-shadow: none;
 }
 
+.studio-logo-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
 .studio-mark {
   width: 38px;
   height: 38px;
