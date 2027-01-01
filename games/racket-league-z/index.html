@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#172940">
+  <title>Racket League Z | Pixel-Art Tennis &amp; Ping Pong by GGme Studio</title>
+  <link rel="canonical" href="https://theggme.com/games/racket-league-z/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="../../favicon_io/site.webmanifest">
+  <link rel="shortcut icon" href="../../favicon_io/favicon.ico">
+
+  <meta name="description" content="Play Racket League Z, a 16-bit GBA-style arcade sports game combining Tennis 1v1 &amp; 2v2 Doubles with Ping Pong 1v1, real spin physics, 11 venues, and signature ultimates.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Racket League Z | Tennis, Ping Pong &amp; 2v2">
+  <meta property="og:description" content="Arcade pixel-art Tennis (1v1 &amp; 2v2 Doubles) and Ping Pong 1v1 across 11 courts and tables with signature ultimate shots.">
+  <meta property="og:url" content="https://theggme.com/games/racket-league-z/">
+  <meta property="og:site_name" content="GGme Studio">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://theggme.com/assets/games/racket-league-z/header_key_art.png">
+  <meta property="og:image:secure_url" content="https://theggme.com/assets/games/racket-league-z/header_key_art.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="5244">
+  <meta property="og:image:height" content="2950">
+  <meta property="og:image:alt" content="Racket League Z pixel-art Tennis and Ping Pong key art">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Racket League Z | GGme Studio">
+  <meta name="twitter:description" content="16-bit arcade Tennis 1v1/2v2 and Ping Pong 1v1 with spin physics and signature ultimates.">
+  <meta name="twitter:image" content="https://theggme.com/assets/games/racket-league-z/header_key_art.png">
+  <meta name="twitter:image:alt" content="Racket League Z pixel-art Tennis and Ping Pong key art">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "VideoGame",
+          "name": "Racket League Z",
+          "description": "A GBA-style 16-bit pixel-art arcade racket sports game combining Tennis 1v1 & 2v2 Doubles with Ping Pong 1v1 across 11 venues and 8 clubs.",
+          "url": "https://theggme.com/games/racket-league-z/",
+          "image": "https://theggme.com/assets/games/racket-league-z/header_key_art.png",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web, iOS, Android",
+          "gamePlatform": ["Web browser", "iOS", "Android"],
+          "inLanguage": "en",
+          "author": {
+            "@type": "Organization",
+            "name": "GGme Studio",
+            "url": "https://theggme.com/"
+          },
+          "sameAs": [
+            "https://racket-league-ggme.web.app"
+          ]
+        }
+      ]
+    }
+  </script>
+
+  <!-- Dedicated Pixel Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FEV842FX0Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FEV842FX0Z');
+  </script>
+
+  <link rel="stylesheet" href="../../assets/css/zombie-league.css?v=2">
+</head>
+<body class="zl-body">
+
+  <!-- Navigation Bar -->
+  <nav class="zl-nav" aria-label="Primary navigation">
+    <div class="zl-nav-brand">
+      <a href="../../index.html" class="zl-back-btn" title="Back to GGme Studio" aria-label="Back to all games">
+        <span aria-hidden="true">&larr;</span><span class="zl-back-label"> All Games</span>
+      </a>
+      <img src="../../assets/games/racket-league-z/app_icon.png" class="zl-brand-icon pixel-art" alt="Racket League Z Logo">
+      <span class="zl-brand-title">RACKET LEAGUE Z</span>
+    </div>
+
+    <ul class="zl-nav-links">
+      <li><a href="#modes">Modes</a></li>
+      <li><a href="#controls">Controls</a></li>
+      <li><a href="#gallery">Screens</a></li>
+      <li><a href="#play">Play</a></li>
+    </ul>
+
+    <a href="https://racket-league-ggme.web.app" target="_blank" rel="noopener noreferrer" class="zl-btn zl-btn--mint zl-btn--nav">PLAY WEB</a>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="zl-hero" id="hero">
+      <div class="zl-hero-inner">
+        <div>
+          <span class="zl-tab">TENNIS &bull; PING PONG &bull; 2V2</span>
+          <h1 class="zl-hero-title">Racket<br><span style="white-space:nowrap;">League Z</span></h1>
+          <p class="zl-hero-desc">
+            16-bit GBA-style racket action built for crisp rallies. Serve aces in Tennis 1v1 &amp; 2v2 Doubles, bend wild spins in Ping Pong 1v1, and unleash signature ultimates.
+          </p>
+
+          <div class="zl-hero-actions">
+            <a href="https://racket-league-ggme.web.app" target="_blank" rel="noopener noreferrer" class="zl-btn zl-btn--mint">
+              PLAY FREE ON WEB
+            </a>
+            <span class="zl-btn zl-btn--slate" aria-disabled="true">
+              IOS &amp; ANDROID SOON
+            </span>
+          </div>
+
+          <div class="zl-pips">
+            <span class="zl-pip-item"><span class="zl-pip-sq"></span> 11 Courts &amp; Tables</span>
+            <span class="zl-pip-item"><span class="zl-pip-sq zl-pip-sq--coral"></span> 8 Clubs</span>
+            <span class="zl-pip-item"><span class="zl-pip-sq"></span> 11 Signature Ults</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="zl-hero-frame">
+            <img src="../../assets/games/racket-league-z/header_key_art.png" class="pixel-art" alt="Racket League Z key art showing Tennis 2v2, Clay Court, and Ping Pong" width="5244" height="2950">
+          </div>
+          <div class="zl-hero-chip">
+            <img src="../../assets/games/racket-league-z/app_icon.png" class="pixel-art" alt="" aria-hidden="true">
+            <div>
+              <strong>GBA 2.5D PIXEL RALLY ENGINE</strong>
+              <span>Keyboard &bull; Gamepad &bull; Mobile Touch</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Modes -->
+    <section class="zl-section" id="modes">
+      <div class="zl-section-head">
+        <span class="zl-tab">TWO SPORTS, FULL ACTION</span>
+        <h2 class="zl-h2">Step Up to the Line</h2>
+      </div>
+
+      <div class="zl-modes-grid">
+        <article class="zl-mode-card zl-mode-card--hoops">
+          <span class="zl-mode-tag">TENNIS 1V1 &amp; 2V2</span>
+          <h3>Grand Slam Courts</h3>
+          <p>Authentic 0/15/30/40/DEUCE/AD scoring, diagonal serves, Fault/Let/Ace calls, topspin, slice, lob, smash, and outdoor weather.</p>
+          <div class="zl-mode-stats">
+            <div class="zl-stat-row"><span>Courts</span><span>6 Venues (Hard to Pro)</span></div>
+            <div class="zl-stat-row"><span>Formats</span><span>1v1 Singles &amp; 2v2 Doubles</span></div>
+            <div class="zl-stat-row"><span>Clubs</span><span>8 Parody Clubs</span></div>
+          </div>
+        </article>
+
+        <article class="zl-mode-card zl-mode-card--soccer">
+          <span class="zl-mode-tag">PING PONG 1V1</span>
+          <h3>High-Speed Table Spin</h3>
+          <p>Real bounce rules (own table &rarr; net &rarr; opponent), 7/11-point deuce matches, side-spin curves, edge clips, and net cords.</p>
+          <div class="zl-mode-stats">
+            <div class="zl-stat-row"><span>Tables</span><span>5 Rooms (Rec to Rooftop)</span></div>
+            <div class="zl-stat-row"><span>Scoring</span><span>7 or 11 pts (Win by 2)</span></div>
+            <div class="zl-stat-row"><span>Shots</span><span>Topspin, Backspin &amp; Smash</span></div>
+          </div>
+        </article>
+
+        <article class="zl-mode-card zl-mode-card--siege">
+          <span class="zl-mode-tag">CUPS &amp; ULTIMATES</span>
+          <h3>Road to the Trophy</h3>
+          <p>Conquer 3-round Grand Slam &amp; Table Cup brackets with round modifiers, post-match perks, and character-specific ultimate shots.</p>
+          <div class="zl-mode-stats">
+            <div class="zl-stat-row"><span>Bracket</span><span>Round 1 &rarr; Semi &rarr; Boss</span></div>
+            <div class="zl-stat-row"><span>Signatures</span><span>Rocket, Viper, Ghost, Volt</span></div>
+            <div class="zl-stat-row"><span>Trophies</span><span>Persistent Cup Cabinet</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Controls -->
+    <section class="zl-section" id="controls">
+      <div class="zl-section-head">
+        <span class="zl-tab zl-tab--coral">GBA 2-BUTTON + DIVE</span>
+        <h2 class="zl-h2">Instant Pick-Up Controls</h2>
+      </div>
+
+      <div class="zl-controls-grid">
+        <article class="zl-control-card">
+          <span class="zl-key-badge">A</span>
+          <h3>Drive / Smash / Serve</h3>
+          <p>Tap or hold Space / K / Z (touch A) to time PERFECT forehands, blistering smashes, topspin loops, and crisp serves.</p>
+        </article>
+        <article class="zl-control-card">
+          <span class="zl-key-badge zl-key-badge--coral">B</span>
+          <h3>Slice / Lob / Chop</h3>
+          <p>Tap J / X (touch B) for biting slices or backspin chops. Hold in Tennis to send a sky-high Rainbow Lob over net rushers.</p>
+        </article>
+        <article class="zl-control-card">
+          <span class="zl-key-badge zl-key-badge--slate">R</span>
+          <h3>Sprint / Dive / Swap</h3>
+          <p>Hold Shift / Q / E (touch R) to dash across the baseline or dive for impossible saves. Press Tab in 2v2 Doubles to switch partners.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Screenshots Carousel -->
+    <section class="zl-section" id="gallery">
+      <div class="zl-section-head">
+        <span class="zl-tab">GAME SHOWCASE</span>
+        <h2 class="zl-h2">Inside Racket League Z</h2>
+      </div>
+
+      <div class="zl-carousel-wrap">
+        <div class="zl-carousel-viewport">
+          <div class="zl-carousel-track" id="carousel-track">
+            <div class="zl-slide">
+              <div class="zl-slide-media">
+                <img src="../../assets/games/racket-league-z/01_tennis_2v2_clay.png" class="pixel-art" alt="Racket League Z Tennis 2v2 Doubles on Clay Court">
+              </div>
+              <div class="zl-slide-caption">
+                <span class="zl-slide-title">01 &bull; Tennis 2v2 Clay</span>
+                <span class="zl-slide-desc">Team up in fast-paced doubles with partner swaps and net volleys.</span>
+              </div>
+            </div>
+            <div class="zl-slide">
+              <div class="zl-slide-media">
+                <img src="../../assets/games/racket-league-z/02_tennis_fire_smash.png" class="pixel-art" alt="Racket League Z blazing Fire Smash ultimate">
+              </div>
+              <div class="zl-slide-caption">
+                <span class="zl-slide-title">02 &bull; Fire Smash Ultimate</span>
+                <span class="zl-slide-desc">Charge your meter and blast signature shots past stunned rivals.</span>
+              </div>
+            </div>
+            <div class="zl-slide">
+              <div class="zl-slide-media">
+                <img src="../../assets/games/racket-league-z/03_pingpong_rally.png" class="pixel-art" alt="Racket League Z Ping Pong 1v1 high-speed rally">
+              </div>
+              <div class="zl-slide-caption">
+                <span class="zl-slide-title">03 &bull; Ping Pong Rally</span>
+                <span class="zl-slide-desc">Real bounce rules, edge clips, net cords, and lightning rallies.</span>
+              </div>
+            </div>
+            <div class="zl-slide">
+              <div class="zl-slide-media">
+                <img src="../../assets/games/racket-league-z/04_tennis_viper_ult.png" class="pixel-art" alt="Racket League Z Viper Spin curving ultimate shot">
+              </div>
+              <div class="zl-slide-caption">
+                <span class="zl-slide-title">04 &bull; Viper Spin</span>
+                <span class="zl-slide-desc">Bending snake curves, Ghost Drops, Volt Drives, and Spore Freezes.</span>
+              </div>
+            </div>
+            <div class="zl-slide">
+              <div class="zl-slide-media">
+                <img src="../../assets/games/racket-league-z/05_pingpong_phantom.png" class="pixel-art" alt="Racket League Z Ping Pong Phantom Flick ultimate">
+              </div>
+              <div class="zl-slide-caption">
+                <span class="zl-slide-title">05 &bull; Phantom Flick</span>
+                <span class="zl-slide-desc">Snap wicked side-spin angles across 5 unique table tennis rooms.</span>
+              </div>
+            </div>
+            <div class="zl-slide">
+              <div class="zl-slide-media">
+                <img src="../../assets/games/racket-league-z/06_draft_roster.png" class="pixel-art" alt="Racket League Z athlete roster and club draft screen">
+              </div>
+              <div class="zl-slide-caption">
+                <span class="zl-slide-title">06 &bull; Roster &amp; Clubs</span>
+                <span class="zl-slide-desc">Pick your duo, rep 8 parody clubs, and chase Grand Slam cups.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="zl-carousel-controls">
+          <button class="zl-carousel-btn prev" type="button" onclick="moveCarousel(-1)" aria-label="Previous screenshot">&lt;</button>
+          <div class="zl-carousel-dots" id="carousel-dots-container"></div>
+          <button class="zl-carousel-btn next" type="button" onclick="moveCarousel(1)" aria-label="Next screenshot">&gt;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Play CTA -->
+    <section class="zl-section" id="play">
+      <div class="zl-cta-box">
+        <div>
+          <div class="zl-cta-brand">
+            <img src="../../assets/games/racket-league-z/app_icon.png" class="pixel-art" alt="Racket League Z Icon">
+            <span class="zl-tab" style="margin-bottom:0;">PLAYABLE NOW ON WEB</span>
+          </div>
+          <h2>Game, Set, Match</h2>
+          <p>Launch Racket League Z directly in your browser with keyboard, gamepad, or mobile landscape touch controls.</p>
+          <p class="zl-cta-note">Native iOS &amp; Android store releases coming soon.</p>
+        </div>
+
+        <a href="https://racket-league-ggme.web.app" target="_blank" rel="noopener noreferrer" class="zl-btn zl-btn--coral">
+          LAUNCH RACKET LEAGUE Z &rarr;
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="zl-footer">
+    <div class="zl-footer-inner">
+      <div class="zl-footer-links">
+        <a href="../../index.html">All Games</a>
+        <a href="../zombie-league/">Zombie League</a>
+        <a href="../zombie-f1/">Zombie F1</a>
+        <a href="../crossroads-chaos/">Crossroads Chaos</a>
+        <a href="../../game_support.html">Support</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../terms.html">Terms</a>
+      </div>
+      <div class="zl-footer-copy">&copy; 2026 GGme Studio. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    let currentSlide = 0;
+    const totalSlides = document.querySelectorAll('.zl-slide').length;
+    const carouselTrack = document.getElementById('carousel-track');
+
+    function buildCarouselDots() {
+      const container = document.getElementById('carousel-dots-container');
+      container.innerHTML = '';
+      for (let i = 0; i < totalSlides; i++) {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = `zl-dot ${i === 0 ? 'active' : ''}`;
+        dot.setAttribute('aria-label', `Show screenshot ${i + 1}`);
+        dot.setAttribute('aria-current', i === 0 ? 'true' : 'false');
+        dot.onclick = () => jumpToSlide(i);
+        container.appendChild(dot);
+      }
+    }
+
+    function moveCarousel(direction) {
+      currentSlide = (currentSlide + direction + totalSlides) % totalSlides;
+      updateCarouselDOM();
+    }
+
+    function jumpToSlide(index) {
+      currentSlide = index;
+      updateCarouselDOM();
+    }
+
+    function updateCarouselDOM() {
+      carouselTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+      document.querySelectorAll('.zl-dot').forEach((dot, idx) => {
+        const active = idx === currentSlide;
+        dot.classList.toggle('active', active);
+        dot.setAttribute('aria-current', String(active));
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', buildCarouselDots);
+  </script>
+</body>
+</html>

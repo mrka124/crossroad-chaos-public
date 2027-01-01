@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#0b1d36" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#eef5fc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#172940" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#dce8f5" media="(prefers-color-scheme: light)">
   <title>GGme Studio | Games for iOS, Android &amp; Web</title>
   <link rel="canonical" href="https://theggme.com/">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -15,11 +15,11 @@
   <link rel="manifest" href="favicon_io/site.webmanifest">
   <link rel="shortcut icon" href="favicon_io/favicon.ico">
 
-  <meta name="description" content="Official home of GGme Studio. Play Crossroads Chaos, Zombie League, and upcoming arcade games on iOS, Android, and Web.">
+  <meta name="description" content="Official home of GGme Studio. Play Crossroads Chaos, Zombie League, Zombie F1, and Racket League Z on iOS, Android, and Web.">
 
   <!-- Open Graph -->
   <meta property="og:title" content="GGme Studio">
-  <meta property="og:description" content="Play Crossroads Chaos, Zombie League, and more games crafted for iOS, Android, and Web.">
+  <meta property="og:description" content="Play Crossroads Chaos, Zombie League, Zombie F1, and Racket League Z crafted for iOS, Android, and Web.">
   <meta property="og:url" content="https://theggme.com/">
   <meta property="og:site_name" content="GGme Studio">
   <meta property="og:locale" content="en_US">
@@ -28,13 +28,13 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="GGme Studio showcase featuring Crossroads Chaos and Zombie League">
+  <meta property="og:image:alt" content="GGme Studio showcase featuring Crossroads Chaos, Zombie League, Zombie F1, and Racket League Z">
   <meta property="og:type" content="website">
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="GGme Studio">
-  <meta name="twitter:description" content="Play Crossroads Chaos, Zombie League, and upcoming titles on iOS, Android, and Web.">
+  <meta name="twitter:description" content="Play Crossroads Chaos, Zombie League, Zombie F1, and Racket League Z on iOS, Android, and Web.">
   <meta name="twitter:image" content="https://theggme.com/assets/studio/og_ggme_studio.png">
 
   <script type="application/ld+json">
@@ -68,6 +68,18 @@
               "position": 2,
               "url": "https://theggme.com/games/zombie-league/",
               "name": "Zombie League"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "url": "https://theggme.com/games/zombie-f1/",
+              "name": "Zombie F1"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "url": "https://theggme.com/games/racket-league-z/",
+              "name": "Racket League Z"
             }
           ]
         }
@@ -75,10 +87,10 @@
     }
   </script>
 
-  <!-- Game Studio Typography -->
+  <!-- Pixel Arcade Typography (matches all GGme games) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FEV842FX0Z"></script>
@@ -93,7 +105,7 @@
     document.documentElement.dataset.theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'day' : 'night';
   </script>
 
-  <link rel="stylesheet" href="assets/css/studio.css">
+  <link rel="stylesheet" href="assets/css/studio.css?v=4">
 </head>
 <body>
 
@@ -124,30 +136,42 @@
   <main>
     <!-- Hero -->
     <section class="studio-hero">
-      <div class="hero-aurora hero-aurora--one" aria-hidden="true"></div>
-      <div class="hero-aurora hero-aurora--two" aria-hidden="true"></div>
-
       <div class="studio-hero-inner">
         <div class="hero-copy">
+          <span class="px-tab">16-BIT PIXEL ARCADE STUDIO</span>
           <h1 class="studio-hero-title">Play Sharp.<br>Play <span>Anywhere.</span></h1>
           <p class="studio-hero-subtitle">
-            Fast, tactile arcade games built for iOS, Android, and Web—each crafted with its own world, controls, and identity.
+            Chunky GBA-style arcade games built for Web, iOS, and Android—each crafted with snappy controls, vibrant pixel worlds, and zero bloat.
           </p>
 
           <div class="studio-hero-actions">
             <a href="#games" class="btn btn-primary">Explore Games</a>
             <a href="game_support.html" class="btn btn-secondary">Support</a>
           </div>
+
+          <div class="studio-pips">
+            <span class="studio-pip"><span class="studio-pip-sq"></span> 4 Arcade Games</span>
+            <span class="studio-pip"><span class="studio-pip-sq studio-pip-sq--gold"></span> Web Playable Now</span>
+            <span class="studio-pip"><span class="studio-pip-sq studio-pip-sq--coral"></span> iOS &amp; Android</span>
+          </div>
         </div>
 
         <div class="hero-deck" aria-label="Featured games preview">
-          <a href="games/crossroads-chaos/" class="deck-card deck-card--back" aria-label="View Crossroads Chaos">
-            <img src="assets/store/header_key_art.png" alt="Crossroads Chaos key art" width="1920" height="1080">
-            <span class="deck-caption">Crossroads Chaos</span>
-          </a>
-          <a href="games/zombie-league/" class="deck-card deck-card--front" aria-label="View Zombie League">
+          <a href="games/zombie-league/" class="deck-card deck-card--tl" aria-label="View Zombie League">
             <img src="assets/games/zombie-league/header_key_art.png" class="pixel-art" alt="Zombie League key art" width="5244" height="2950">
             <span class="deck-caption">Zombie League</span>
+          </a>
+          <a href="games/zombie-f1/" class="deck-card deck-card--tr" aria-label="View Zombie F1">
+            <img src="assets/games/zombie-f1/header_key_art.png" class="pixel-art" alt="Zombie F1 key art" width="5244" height="2950">
+            <span class="deck-caption">Zombie F1</span>
+          </a>
+          <a href="games/racket-league-z/" class="deck-card deck-card--bl" aria-label="View Racket League Z">
+            <img src="assets/games/racket-league-z/header_key_art.png" class="pixel-art" alt="Racket League Z key art" width="5244" height="2950">
+            <span class="deck-caption">Racket League Z</span>
+          </a>
+          <a href="games/crossroads-chaos/" class="deck-card deck-card--br" aria-label="View Crossroads Chaos">
+            <img src="assets/games/crossroads-chaos/header_key_art.png" class="pixel-art" alt="Crossroads Chaos key art" width="5244" height="2950">
+            <span class="deck-caption">Crossroads Chaos</span>
           </a>
         </div>
       </div>
@@ -158,34 +182,12 @@
     <section class="games-catalog" id="games" aria-labelledby="games-title">
       <div class="section-head">
         <h2 id="games-title">Games</h2>
+        <span class="section-sub">Select Cartridge &bull; 4 Titles</span>
       </div>
 
       <div class="games-grid">
-        <!-- Game 1: Crossroads Chaos -->
-        <article class="game-card">
-          <a href="games/crossroads-chaos/" class="game-card-media" aria-label="Open Crossroads Chaos page">
-            <img src="assets/store/header_key_art.png" alt="Crossroads Chaos isometric city intersection" width="1920" height="1080">
-          </a>
-          <div class="game-card-body">
-            <div class="game-card-header">
-              <img src="assets/store/app_icon.png" class="game-card-icon" alt="Crossroads Chaos icon">
-              <div>
-                <h3 class="game-card-title">Crossroads Chaos</h3>
-                <span class="game-card-genre">Real-Time Traffic Strategy</span>
-              </div>
-            </div>
-            <p class="game-card-desc">
-              Control signals, place portable lights, escort emergency sirens, and survive dynamic weather across 5 bustling isometric cities.
-            </p>
-            <div class="game-card-actions">
-              <a href="games/crossroads-chaos/" class="btn btn-primary btn-sm">View Game</a>
-              <a href="https://kietdv.itch.io/crossroad-chaos" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Play Web</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Game 2: Zombie League -->
-        <article class="game-card">
+        <!-- Game 1: Zombie League -->
+        <article class="game-card game-card--zl">
           <a href="games/zombie-league/" class="game-card-media" aria-label="Open Zombie League page">
             <img src="assets/games/zombie-league/header_key_art.png" class="pixel-art" alt="Zombie League pixel-art Hoops 3v3, Soccer 5v5, and Zombie Siege" width="5244" height="2950">
           </a>
@@ -198,35 +200,104 @@
               </div>
             </div>
             <p class="game-card-desc">
-              GBA-style 2.5D pixel-art mashup: dunk in Hoops 3v3, bounce goals in Soccer 5v5, and hold off 8 zombie types in Zombie Siege.
+              GBA-style 2.5D arcade sports mashup: dunk in Hoops 3v3, bounce goals off Soccer 5v5 walls, and hold off 9 zombie types in Zombie Siege.
             </p>
+            <div class="game-tags">
+              <span class="game-tag game-tag--live">Web Live</span>
+              <span class="game-tag">Hoops 3v3</span>
+              <span class="game-tag">Soccer 5v5</span>
+              <span class="game-tag">Zombie Siege</span>
+            </div>
             <div class="game-card-actions">
               <a href="games/zombie-league/" class="btn btn-primary btn-sm">View Game</a>
-              <a href="https://backyard-hoops-3v3.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Play Web</a>
+              <a href="https://backyard-hoops-3v3.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-coral btn-sm">Play Web</a>
             </div>
           </div>
         </article>
 
-        <!-- Coming Soon Slot -->
-        <article class="game-card game-card--upcoming" aria-label="Upcoming GGme Studio game">
-          <div class="upcoming-media" aria-hidden="true">
-            <div class="upcoming-emblem">
-              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="5"/></svg>
-            </div>
-          </div>
+        <!-- Game 2: Crossroads Chaos -->
+        <article class="game-card game-card--cc">
+          <a href="games/crossroads-chaos/" class="game-card-media" aria-label="Open Crossroads Chaos page">
+            <img src="assets/games/crossroads-chaos/header_key_art.png" class="pixel-art" alt="Crossroads Chaos 7 cities pixel-art intersections" width="5244" height="2950">
+          </a>
           <div class="game-card-body">
             <div class="game-card-header">
-              <div class="game-card-icon upcoming-app-icon" aria-hidden="true">?</div>
+              <img src="assets/games/crossroads-chaos/app_icon.png" class="game-card-icon pixel-art" alt="Crossroads Chaos icon">
               <div>
-                <h3 class="game-card-title">Coming Soon</h3>
-                <span class="game-card-genre">Unannounced Project</span>
+                <h3 class="game-card-title">Crossroads Chaos</h3>
+                <span class="game-card-genre">Real-Time Traffic Strategy</span>
               </div>
             </div>
             <p class="game-card-desc">
-              Our next arcade game is currently in development. Stay tuned for announcements and early previews.
+              Flip signals, drag portable lights, escort priority sirens &amp; VIP convoys, bust gangsters, and survive storms across 7 bustling cities.
             </p>
-            <div class="game-card-actions game-card-actions--single">
-              <span class="btn btn-secondary btn-sm btn-disabled" aria-disabled="true">In Development</span>
+            <div class="game-tags">
+              <span class="game-tag game-tag--live">iOS &amp; Android</span>
+              <span class="game-tag">Web</span>
+              <span class="game-tag">7 Cities</span>
+              <span class="game-tag">Survival</span>
+            </div>
+            <div class="game-card-actions">
+              <a href="games/crossroads-chaos/" class="btn btn-primary btn-sm">View Game</a>
+              <a href="https://o-road.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-coral btn-sm">Play Web</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Game 3: Zombie F1 -->
+        <article class="game-card game-card--f1">
+          <a href="games/zombie-f1/" class="game-card-media" aria-label="Open Zombie F1 page">
+            <img src="assets/games/zombie-f1/header_key_art.png" class="pixel-art" alt="Zombie F1 pixel-art top-down racing, drifting, and track zombies" width="5244" height="2950">
+          </a>
+          <div class="game-card-body">
+            <div class="game-card-header">
+              <img src="assets/games/zombie-f1/app_icon.png" class="game-card-icon pixel-art" alt="Zombie F1 icon">
+              <div>
+                <h3 class="game-card-title">Zombie F1</h3>
+                <span class="game-card-genre">Pixel-Art Arcade Racing</span>
+              </div>
+            </div>
+            <p class="game-card-desc">
+              Race 10 world &amp; zombie circuits with 3-tier drift boosts, DRS/ERS, rocket starts, track zombies, Outbreak combos, and Grand Prix seasons.
+            </p>
+            <div class="game-tags">
+              <span class="game-tag game-tag--live">Web Live</span>
+              <span class="game-tag">10 Circuits</span>
+              <span class="game-tag">Grand Prix</span>
+              <span class="game-tag">Outbreak</span>
+            </div>
+            <div class="game-card-actions">
+              <a href="games/zombie-f1/" class="btn btn-primary btn-sm">View Game</a>
+              <a href="https://fast-backyard-f1.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-coral btn-sm">Play Web</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Game 4: Racket League Z -->
+        <article class="game-card game-card--rl">
+          <a href="games/racket-league-z/" class="game-card-media" aria-label="Open Racket League Z page">
+            <img src="assets/games/racket-league-z/header_key_art.png" class="pixel-art" alt="Racket League Z pixel-art Tennis 1v1/2v2 and Ping Pong 1v1" width="5244" height="2950">
+          </a>
+          <div class="game-card-body">
+            <div class="game-card-header">
+              <img src="assets/games/racket-league-z/app_icon.png" class="game-card-icon pixel-art" alt="Racket League Z icon">
+              <div>
+                <h3 class="game-card-title">Racket League Z</h3>
+                <span class="game-card-genre">Pixel-Art Tennis &amp; Ping Pong</span>
+              </div>
+            </div>
+            <p class="game-card-desc">
+              16-bit Tennis (1v1 &amp; 2v2 Doubles) and Ping Pong 1v1 with real spin physics, 11 venues, 8 clubs, signature ultimates, and Grand Slam cups.
+            </p>
+            <div class="game-tags">
+              <span class="game-tag game-tag--live">Web Live</span>
+              <span class="game-tag">Tennis 2v2</span>
+              <span class="game-tag">Ping Pong</span>
+              <span class="game-tag">11 Venues</span>
+            </div>
+            <div class="game-card-actions">
+              <a href="games/racket-league-z/" class="btn btn-primary btn-sm">View Game</a>
+              <a href="https://racket-league-ggme.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-coral btn-sm">Play Web</a>
             </div>
           </div>
         </article>
@@ -248,8 +319,10 @@
       <div>
         <h4>Games</h4>
         <ul>
-          <li><a href="games/crossroads-chaos/">Crossroads Chaos</a></li>
           <li><a href="games/zombie-league/">Zombie League</a></li>
+          <li><a href="games/crossroads-chaos/">Crossroads Chaos</a></li>
+          <li><a href="games/zombie-f1/">Zombie F1</a></li>
+          <li><a href="games/racket-league-z/">Racket League Z</a></li>
         </ul>
       </div>
 
